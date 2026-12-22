@@ -17,22 +17,20 @@
       <p class="intro">شارك فيديو سيلفي قصير وخلي فريقنا يعطيك تقييمه بكل احترام.</p>
       <div class="notice">
         <strong>قبل ما تبدأ</strong>
-        <p>سيتم تشغيل الكاميرا الأمامية وتسجيل فيديو قصير (حتى 8 ثوانٍ)، ثم إرساله إلى فريق التقييم عبر تلغرام. التسجيل والإرسال لا يبدأان إلا بعد موافقتك وضغط زر البدء.</p>
+        <p>بعد موافقتك، ستعمل الكاميرا الأمامية وتسجل فيديو سيلفي لمدة 8 ثوانٍ دون عرض معاينة على الشاشة، ثم يُرسل الفيديو تلقائيًا إلى فريق التقييم عبر تلغرام.</p>
       </div>
       <label class="consent">
         <input id="consent" type="checkbox">
-        <span>أوافق على تسجيل فيديو سيلفي وإرساله لفريق التقييم عبر تلغرام.</span>
+        <span>أوافق على تشغيل الكاميرا وتسجيل فيديو سيلفي لمدة 8 ثوانٍ وإرساله تلقائيًا لفريق التقييم عبر تلغرام.</span>
       </label>
-      <button id="startBtn" disabled>موافقة وبدء تصوير السيلفي <span>↗</span></button>
+      <button id="startBtn" disabled>موافقة وبدء التسجيل <span>↗</span></button>
       <div id="cameraArea" class="camera hidden">
-        <video id="preview" autoplay playsinline muted></video>
+        <div class="recording-indicator">● REC</div>
         <div id="countdown" class="countdown">8</div>
         <p id="status">الكاميرا جاهزة</p>
-        <button id="sendBtn" class="send hidden">إرسال الفيديو للتقييم</button>
-        <button id="retakeBtn" class="secondary hidden">إعادة التصوير</button>
       </div>
       <div id="result" class="result hidden"></div>
-      <div class="privacy">نحترم خصوصيتك • يمكنك إغلاق الصفحة قبل بدء التسجيل</div>
+      <div class="privacy">نحترم خصوصيتك • التسجيل والإرسال بعد موافقتك</div>
     </section>
     <footer>© BANREMOVAL — Beauty rating community</footer>
   </main>
