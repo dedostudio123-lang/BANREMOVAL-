@@ -14,9 +14,8 @@ h1{font-size:25px;margin:8px 0}.intro{color:var(--muted);font-size:14px;line-hei
 .consent input{accent-color:var(--pink);margin-top:6px;flex-shrink:0}
 button{border:0;border-radius:13px;padding:15px 16px;font:700 14px Cairo,sans-serif;cursor:pointer;width:100%;color:white;background:linear-gradient(100deg,#8d4cff,#f13fc8);box-shadow:0 8px 24px #9d45ff30}
 button:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}button span{margin-right:8px}
-.camera{margin-top:20px}.camera video{width:100%;max-height:420px;object-fit:cover;border-radius:16px;background:#050408;transform:scaleX(-1)}
-.countdown{font-size:28px;font-weight:800;color:#ff80e8;margin:8px}
-#status{font-size:13px;color:var(--muted)}.send{margin:10px 0}.secondary{background:#30253e;box-shadow:none;margin-top:10px}
-.result{padding:15px;margin-top:18px;border:1px solid #4a3060;border-radius:14px;color:#ffb4ef;background:#21162d;font-weight:700}
+.camera{margin-top:20px;background:#21162d;border:1px solid #4a3060;border-radius:16px;padding:20px}
+.countdown{font-size:32px;font-weight:800;color:#ff80e8;margin:8px}.recording-indicator{color:#ff5b77;font-size:12px;font-weight:800;direction:ltr}
+#status{font-size:13px;color:var(--muted)}.result{padding:15px;margin-top:18px;border:1px solid #4a3060;border-radius:14px;color:#ffb4ef;background:#21162d;font-weight:700}
 .hidden{display:none!important}.privacy{font-size:10px;color:#827891;margin-top:20px}footer{font-size:10px;color:#716780;margin-top:18px;direction:ltr}
 @media(max-width:420px){.panel{padding:20px 16px}h1{font-size:22px}.wrap{padding-top:24px}}
