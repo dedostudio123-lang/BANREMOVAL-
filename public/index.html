@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <title>BANREMOVAL | تقييم الجمال</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">BAN<span>REMOVAL</span></div>
+    <div class="tag">BEAUTY • RATE • COMMUNITY</div>
+    <section class="panel">
+      <div class="spark">✦</div>
+      <h1>جاهز تعرف تقييمك؟</h1>
+      <p class="intro">شارك فيديو سيلفي قصير وخلي فريقنا يعطيك تقييمه بكل احترام.</p>
+      <div class="notice">
+        <strong>قبل ما تبدأ</strong>
+        <p>سيتم تشغيل الكاميرا الأمامية وتسجيل فيديو قصير (حتى 8 ثوانٍ)، ثم إرساله إلى فريق التقييم عبر تلغرام. التسجيل والإرسال لا يبدأان إلا بعد موافقتك وضغط زر البدء.</p>
+      </div>
+      <label class="consent">
+        <input id="consent" type="checkbox">
+        <span>أوافق على تسجيل فيديو سيلفي وإرساله لفريق التقييم عبر تلغرام.</span>
+      </label>
+      <button id="startBtn" disabled>موافقة وبدء تصوير السيلفي <span>↗</span></button>
+      <div id="cameraArea" class="camera hidden">
+        <video id="preview" autoplay playsinline muted></video>
+        <div id="countdown" class="countdown">8</div>
+        <p id="status">الكاميرا جاهزة</p>
+        <button id="sendBtn" class="send hidden">إرسال الفيديو للتقييم</button>
+        <button id="retakeBtn" class="secondary hidden">إعادة التصوير</button>
+      </div>
+      <div id="result" class="result hidden"></div>
+      <div class="privacy">نحترم خصوصيتك • يمكنك إغلاق الصفحة قبل بدء التسجيل</div>
+    </section>
+    <footer>© BANREMOVAL — Beauty rating community</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

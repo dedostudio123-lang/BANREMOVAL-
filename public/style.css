@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+:root{--bg:#090711;--panel:#151122;--pink:#ff4bd8;--purple:#9d65ff;--text:#f8f4ff;--muted:#aaa2bd}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#25113d 0%,var(--bg) 55%);color:var(--text);font-family:Cairo,system-ui,sans-serif;min-height:100vh}
+.wrap{width:min(92%,520px);margin:0 auto;padding:34px 0 24px;text-align:center}
+.brand{font-size:30px;font-weight:800;letter-spacing:1px}.brand span{color:var(--pink)}
+.tag{font-size:10px;letter-spacing:4px;color:#a99bbf;margin:2px 0 25px;direction:ltr}
+.panel{background:linear-gradient(145deg,#1b142a,#100d1b);border:1px solid #39264e;border-radius:24px;padding:25px 21px;box-shadow:0 20px 70px #0008}
+.spark{width:45px;height:45px;border-radius:15px;margin:0 auto 10px;background:#341a4b;color:var(--pink);display:grid;place-items:center;font-size:25px}
+h1{font-size:25px;margin:8px 0}.intro{color:var(--muted);font-size:14px;line-height:1.9;margin:0 0 20px}
+.notice{text-align:right;background:#21182e;border:1px solid #3b2b4d;border-radius:15px;padding:14px;font-size:12px;line-height:1.8;color:#d8cde7}
+.notice strong{color:#ff9bea;font-size:14px}.notice p{margin:5px 0 0}
+.consent{display:flex;gap:10px;align-items:flex-start;text-align:right;font-size:12px;color:#d8d0e4;line-height:1.8;margin:18px 0}
+.consent input{accent-color:var(--pink);margin-top:6px;flex-shrink:0}
+button{border:0;border-radius:13px;padding:15px 16px;font:700 14px Cairo,sans-serif;cursor:pointer;width:100%;color:white;background:linear-gradient(100deg,#8d4cff,#f13fc8);box-shadow:0 8px 24px #9d45ff30}
+button:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}button span{margin-right:8px}
+.camera{margin-top:20px}.camera video{width:100%;max-height:420px;object-fit:cover;border-radius:16px;background:#050408;transform:scaleX(-1)}
+.countdown{font-size:28px;font-weight:800;color:#ff80e8;margin:8px}
+#status{font-size:13px;color:var(--muted)}.send{margin:10px 0}.secondary{background:#30253e;box-shadow:none;margin-top:10px}
+.result{padding:15px;margin-top:18px;border:1px solid #4a3060;border-radius:14px;color:#ffb4ef;background:#21162d;font-weight:700}
+.hidden{display:none!important}.privacy{font-size:10px;color:#827891;margin-top:20px}footer{font-size:10px;color:#716780;margin-top:18px;direction:ltr}
+@media(max-width:420px){.panel{padding:20px 16px}h1{font-size:22px}.wrap{padding-top:24px}}
